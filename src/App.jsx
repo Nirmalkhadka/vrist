@@ -3,7 +3,7 @@ import jobData from './data/jobdata';
 import JobList from './components/JobList';
 import JobDetails from './components/JobDetails';
 import SuccessModal from './components/SuccessModal';
-import img from './data/1.png';
+// import img from './data/1.png';
 function App() {
   const [selectedJob, setSelectedJob] = useState(null);
   const [showSuccess, setShowSuccess] = useState(false);
@@ -63,7 +63,7 @@ function App() {
             <div className="flex justify-center lg:justify-end">
               <div className="w-full max-w-md h-80 bg-gray-200 rounded-lg flex items-center justify-center">
                 {/* Add your hero image here */}
-                <img src={img} alt="Hero" className="w-full h-full object-cover" style={{ borderRadius: '0.5rem' }} />
+                {/* <img src={img} alt="Hero" className="w-full h-full object-cover" style={{ borderRadius: '0.5rem' }} /> */}
                 {/* <span className="text-gray-400 text-lg">Hero Image Placeholder</span> */}
               </div>
             </div>
