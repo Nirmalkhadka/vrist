@@ -3,7 +3,7 @@ import jobData from './data/jobdata';
 import JobList from './components/JobList';
 import JobDetails from './components/JobDetails';
 import SuccessModal from './components/SuccessModal';
-import img from './assets/1.png';
+import img from './data/1.png';
 function App() {
   const [selectedJob, setSelectedJob] = useState(null);
   const [showSuccess, setShowSuccess] = useState(false);
