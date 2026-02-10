@@ -10,30 +10,30 @@ const jobData = [
   },
   {
     id: 2,
-    title: "Junior Frontend Developer",
+    title: "Senior Frontend Developer",
     company: "TechCorp Solutions",
     location: "San Francisco, CA",
-    type: "Part Time",
+    type: "Full Time",
     description: "We are seeking a talented professional to join our dynamic team. This role offers an excellent opportunity to work on cutting-edge projects with a collaborative group of experts in a fast-paced environment.",
     skills: ["React", "UI/UX", "API", "CSS"]
   },
   {
     id: 3,
-    title: "Senior Backend Developer",
-    company: "Virt Solutions",
+    title: "Senior Frontend Developer",
+    company: "TechCorp Solutions",
     location: "San Francisco, CA",
     type: "Full Time",
     description: "We are seeking a talented professional to join our dynamic team. This role offers an excellent opportunity to work on cutting-edge projects with a collaborative group of experts in a fast-paced environment.",
-    skills: ["Node.js", "Express", "MongoDB", "PostgreSQL"]
+    skills: ["React", "UI/UX", "API", "CSS"]
   },
   {
     id: 4,
-    title: "Senior QA Developer",
-    company: "Virt Solutions",
-    location: "Nepal",
+    title: "Senior Frontend Developer",
+    company: "TechCorp Solutions",
+    location: "San Francisco, CA",
     type: "Full Time",
     description: "We are seeking a talented professional to join our dynamic team. This role offers an excellent opportunity to work on cutting-edge projects with a collaborative group of experts in a fast-paced environment.",
-    skills: ["Selenium", "JUnit", "TestNG", "Postman"]
+    skills: ["React", "UI/UX", "API", "CSS"]
   },
   {
     id: 5,

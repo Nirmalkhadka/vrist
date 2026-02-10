@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import jobData from './data/jobdata';
+import jobData from './data/JobData';
 import JobList from './components/JobList';
 import JobDetails from './components/JobDetails';
 import SuccessModal from './components/SuccessModal';
